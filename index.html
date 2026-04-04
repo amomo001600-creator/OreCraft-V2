@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OreCraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>2D OreCraft</h1>
+
+        <header>
+        <h2>Welcome player!</h2>
+        <audio id="bg-music" src="music.mp3" loop></audio>
+        <input type="button" value="Music" id="musicBtn" class="btn"> 
+        </header>
+
+        <div id="container">
+        <p><strong>Tutorial:</strong></p>
+        <p class="color">You have a bunch of tools🧰</p>
+        <p>Your goal is simple: <strong>Destroy & Build.</strong></p>
+
+        <p><strong>Available tools:</strong></p>
+        <ul>
+            <li>🗡️Sword: Removing Leaves</li>
+            <li>⛏Pickaxe: Breaking stone, ores</li>
+            <li>🪓Axe: Breaking tree</li>
+            <li>🪏Shovel: removing grass, dirt</li>
+        </ul>
+
+        <h3>Game Goal 🏁</h3>
+        <p>
+            Collect resources and use them wisely.</p>
+        <p>And become the ultimate survivor.</p>
+       <button id="start">Start</button>
+    </div>
+  
+    <div id="cont" class="hidden">
+    <div id="tools">
+        <button class="weapon" id="sword">🗡️Sword</button>
+        <button class="weapon" id="pickaxe">⛏Pickaxe</button>
+        <button class="weapon" id="axe">🪓Axe</button>
+        <button class="weapon" id="shovel">🪏Shovel</button>
+        <button id="chest">chest</button>
+
+    </div>
+
+ <div id="world"></div>
+ 
+    <div id="bigbox" class="box">
+
+    <div class="inventory-item" id="inv-tree">
+        <div>tree:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-leaves">
+        <div>leaves:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-grass">
+        <div>grass:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-dirt">
+        <div>dirt:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-stone">
+        <div>stone:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-cobblestone">
+        <div>cobblestone:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-diamond">
+        <div>diamond:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-gold">
+        <div>gold:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-redstone">
+        <div>redstone:</div>
+        <span>0</span>
+    </div>
+
+    <div class="inventory-item" id="inv-emerald">
+        <div>emerald:</div>
+        <span>0</span>
+    </div>
+
+
+    </div>   
+</div>
+   
+
+    <script src="script.js"></script>
+</body>
+</html>

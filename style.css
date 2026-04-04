@@ -1,0 +1,182 @@
+body {
+   background: linear-gradient(#87CEEB, #2e8b57);
+     color:white;
+}
+
+h1 {
+    background: linear-gradient(to right, #76be79, #65c96a, #176c1b);
+
+
+-webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+h2 {
+background: linear-gradient(to bottom right, #00c8ff , #0c1c48);
+
+   -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+#world{
+    display:grid;
+    grid-template-columns:repeat(15,40px);
+    grid-template-rows: repeat(15,40px);
+    gap:1px;
+    margin-top:20px;
+    margin-bottom: 200px;
+   box-shadow:0 0 25px rgb(130, 216, 143);
+   border-radius: 10px;
+}
+.tile:hover {
+    outline: 2px solid white;
+}
+
+#tools{
+   display: flex;
+   flex-direction: column;
+   margin-top:100px;
+   margin-left:40px;
+    gap: 10px;
+    width:130px ;
+    height: 250px;
+    font-size: 14px;
+}
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.weapon{
+    width: 120px;
+    height: 50px;
+    border-radius: 10px; 
+
+}
+.weapon:hover {
+    background-color: #dcdcdc;
+    cursor: pointer;
+}
+#chest{
+    width: 100px;
+    height: 60px;
+    background-color: #dfa915;
+}
+
+.inventory-item{
+display: flex;
+flex-direction: row;
+border: 2px solid black;
+padding:10px;
+margin-top: 10px;
+border-radius: 5px;
+width: 150px;
+background-color: rgba(0, 0, 0, 0.2);
+}
+
+#bigbox{
+  display: grid;
+    gap: 10px;
+    width: 400px;
+    border: none;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+.tile{
+    width:40px;
+    height: 40px;
+    border:1px solid black;
+    background-color: lightblue;
+}
+
+.sky{
+    background: #ACD8E7;
+}
+.grass{
+    background-image: url("photos/grass.png");
+    background-size: cover;
+}
+.dirt{
+   background-image: url("photos/dirt.png");
+    background-size: cover;
+}
+.stone{
+    background:#a5a8a9
+}
+.emerald{
+   background: linear-gradient(to bottom right, #C0C0C0, #50C878 , #90ebff, #CD7F32);
+
+}
+.tree {
+    background-image: url("photos/log.png");
+    background-size: cover;
+}
+.cobblestone{
+background: linear-gradient(
+  135deg,
+  #4A4A4A 0%,
+  #6E6E6E 25%,
+  #8C8C8C 50%,
+  #B0B0B0 75%,
+  #D6D6D6 100%
+);
+}
+.leaves{
+background-image: url("photos/leaves.png");
+    background-size: cover;
+}
+.diamond{
+background-color: cyan;
+}
+
+.gold{
+background-color: gold;
+}
+
+.redstone{
+background-color: rgb(231, 59, 59);
+}
+
+#container{
+border:2px solid black;
+border-radius: 10px;
+font-size:20px;
+display: grid;
+justify-content: center;
+box-shadow: 0 0 10px rgb(32, 32, 32);
+width: 50%;
+margin-left: 25vw;
+}
+
+#cont{
+    margin-top: 20rem;
+    border:none;
+    font-size:20px;
+    display: grid;
+    grid-template-columns: 0.5fr  0.5fr 0.5fr;
+display: none;
+gap: 50px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
